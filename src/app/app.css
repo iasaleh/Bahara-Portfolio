@@ -1,0 +1,9 @@
+nav a {
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  color: #333;
+}
+nav a.active {
+  color: #1976d2;
+  font-weight: bold;
+}
